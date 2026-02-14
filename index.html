@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🔔 叮咚，你有一条通知</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<main class="wrap">
+
+<section id="screenReceive" class="screen active">
+  <div class="card">
+    <div class="badge">🔔 叮咚，你有一条通知</div>
+
+    <h1 class="title">给 Mommy 的一封信 🤍</h1>
+    <button id="openBtn" class="btn primary">打开</button>
+  </div>
+</section>
+
+<section id="screenAsk" class="screen">
+  <div class="card">
+    <div class="badge">来自：你的孩子 🤍</div>
+
+    <div class="scene">
+      <img class="photo" src="photo.jpg" alt="Mommy and Me" />
+    </div>
+
+    <h1 class="title">Mommy，我想对你说…</h1>
+
+    <button id="openLetterBtn" class="btn pink2">打开这封信 💌</button>
+  </div>
+</section>
+
+<section id="screenLetter" class="screen">
+  <div class="card letterCard">
+    <div class="badge">💌 已打开</div>
+
+    <div class="paper">
+      <h2>给 Mommy 的一封信</h2>
+      <div id="typeBox" class="typebox"></div>
+    </div>
+
+    <button id="replayBtn" class="btn ghost">重新播放 ✨</button>
+    <button id="backBtn" class="btn ghost">返回</button>
+  </div>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
